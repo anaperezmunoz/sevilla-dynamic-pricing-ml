@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_95ba2bc901cebef7d571ec1a3dd25c96 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_95ba2bc901cebef7d571ec1a3dd25c96" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_95ba2bc901cebef7d571ec1a3dd25c96 = L.map(
+                "map_95ba2bc901cebef7d571ec1a3dd25c96",
+                {
+                    center: [37.3886, -5.9823],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_f7a3d541012831b15c5b580dd6455485 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri \u0026mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_f7a3d541012831b15c5b580dd6455485.addTo(map_95ba2bc901cebef7d571ec1a3dd25c96);
+        
+    
+            var circle_marker_0999244bc7581eb7b2351ce8535afdd2 = L.circleMarker(
+                [37.3891, -5.9945],
+                {"bubblingMouseEvents": true, "color": "#1976D2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1976D2", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.318181818181818, "stroke": true, "weight": 3}
+            ).addTo(map_95ba2bc901cebef7d571ec1a3dd25c96);
+        
+    
+        var popup_dca0caea1c68ceed9f840f9de90c2b14 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_2fb6b06245aadc497f27febdc7f4542d = $(`<div id="html_2fb6b06245aadc497f27febdc7f4542d" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 225px;">         <h4 style="margin-bottom: 5px; color: #1976D2;">📍 Casco Antiguo</h4>         <b>Trayectos (Ida/Vuelta) en Feria:</b> 227<br>         <b>Precio medio Normal:</b> 8.01 €<br>         <b>Precio medio Feria:</b> 10.46 €<br>         <b>Subida media:</b> <span style="color: green;">+30.6%</span>     </div>     </div>`)[0];
+                popup_dca0caea1c68ceed9f840f9de90c2b14.setContent(html_2fb6b06245aadc497f27febdc7f4542d);
+            
+        
+
+        circle_marker_0999244bc7581eb7b2351ce8535afdd2.bindPopup(popup_dca0caea1c68ceed9f840f9de90c2b14)
+        ;
+
+        
+    
+    
+            circle_marker_0999244bc7581eb7b2351ce8535afdd2.bindTooltip(
+                `<div>
+                     Casco Antiguo: 227 trayectos en Feria (Haz clic)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_71a044139b56685da64698cb9f54a7cb = L.circleMarker(
+                [37.3836, -6.0056],
+                {"bubblingMouseEvents": true, "color": "#1976D2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1976D2", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.909090909090908, "stroke": true, "weight": 3}
+            ).addTo(map_95ba2bc901cebef7d571ec1a3dd25c96);
+        
+    
+        var popup_d1d9323148aca820977db3b1b93a8d65 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_cad2e190c5ee9eea72711a2a501b017c = $(`<div id="html_cad2e190c5ee9eea72711a2a501b017c" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 225px;">         <h4 style="margin-bottom: 5px; color: #1976D2;">📍 Triana</h4>         <b>Trayectos (Ida/Vuelta) en Feria:</b> 240<br>         <b>Precio medio Normal:</b> 8.73 €<br>         <b>Precio medio Feria:</b> 11.31 €<br>         <b>Subida media:</b> <span style="color: green;">+29.6%</span>     </div>     </div>`)[0];
+                popup_d1d9323148aca820977db3b1b93a8d65.setContent(html_cad2e190c5ee9eea72711a2a501b017c);
+            
+        
+
+        circle_marker_71a044139b56685da64698cb9f54a7cb.bindPopup(popup_d1d9323148aca820977db3b1b93a8d65)
+        ;
+
+        
+    
+    
+            circle_marker_71a044139b56685da64698cb9f54a7cb.bindTooltip(
+                `<div>
+                     Triana: 240 trayectos en Feria (Haz clic)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a9be8bdddd6bd26b7f57da897bd976e5 = L.circleMarker(
+                [37.3756, -5.9994],
+                {"bubblingMouseEvents": true, "color": "#D32F2F", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D32F2F", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25.181818181818183, "stroke": true, "weight": 3}
+            ).addTo(map_95ba2bc901cebef7d571ec1a3dd25c96);
+        
+    
+        var popup_645d1c2975dfe3eabaa2f26b5f96f4bf = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_333da91d91c83c1c2d7768afaa3202d1 = $(`<div id="html_333da91d91c83c1c2d7768afaa3202d1" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 225px;">         <h4 style="margin-bottom: 5px; color: #D32F2F;">📍 Los Remedios</h4>         <b>Trayectos (Ida/Vuelta) en Feria:</b> 554<br>         <b>Precio medio Normal:</b> 8.83 €<br>         <b>Precio medio Feria:</b> 12.59 €<br>         <b>Subida media:</b> <span style="color: green;">+42.6%</span>     </div>     </div>`)[0];
+                popup_645d1c2975dfe3eabaa2f26b5f96f4bf.setContent(html_333da91d91c83c1c2d7768afaa3202d1);
+            
+        
+
+        circle_marker_a9be8bdddd6bd26b7f57da897bd976e5.bindPopup(popup_645d1c2975dfe3eabaa2f26b5f96f4bf)
+        ;
+
+        
+    
+    
+            circle_marker_a9be8bdddd6bd26b7f57da897bd976e5.bindTooltip(
+                `<div>
+                     Los Remedios: 554 trayectos en Feria (Haz clic)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_60dec5d7d837e20dc68bf10299c21a2c = L.circleMarker(
+                [37.3861, -5.9733],
+                {"bubblingMouseEvents": true, "color": "#1976D2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1976D2", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_95ba2bc901cebef7d571ec1a3dd25c96);
+        
+    
+        var popup_8ce3e533b588cf217f1a38096eee9cf8 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_5f8a4c7ec747dd13a6e320c095f76760 = $(`<div id="html_5f8a4c7ec747dd13a6e320c095f76760" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 225px;">         <h4 style="margin-bottom: 5px; color: #1976D2;">📍 Nervión</h4>         <b>Trayectos (Ida/Vuelta) en Feria:</b> 161<br>         <b>Precio medio Normal:</b> 8.71 €<br>         <b>Precio medio Feria:</b> 12.80 €<br>         <b>Subida media:</b> <span style="color: green;">+46.9%</span>     </div>     </div>`)[0];
+                popup_8ce3e533b588cf217f1a38096eee9cf8.setContent(html_5f8a4c7ec747dd13a6e320c095f76760);
+            
+        
+
+        circle_marker_60dec5d7d837e20dc68bf10299c21a2c.bindPopup(popup_8ce3e533b588cf217f1a38096eee9cf8)
+        ;
+
+        
+    
+    
+            circle_marker_60dec5d7d837e20dc68bf10299c21a2c.bindTooltip(
+                `<div>
+                     Nervión: 161 trayectos en Feria (Haz clic)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cce918aa82ac8e33bb393828ea3ae21e = L.circleMarker(
+                [37.3919, -5.9756],
+                {"bubblingMouseEvents": true, "color": "#1976D2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1976D2", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_95ba2bc901cebef7d571ec1a3dd25c96);
+        
+    
+        var popup_aebf174e12a64dcbac59f255803f8e6a = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_f3511f14b2e5c1208758b15d880a0233 = $(`<div id="html_f3511f14b2e5c1208758b15d880a0233" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 225px;">         <h4 style="margin-bottom: 5px; color: #1976D2;">📍 Santa Justa</h4>         <b>Trayectos (Ida/Vuelta) en Feria:</b> 145<br>         <b>Precio medio Normal:</b> 8.51 €<br>         <b>Precio medio Feria:</b> 12.35 €<br>         <b>Subida media:</b> <span style="color: green;">+45.1%</span>     </div>     </div>`)[0];
+                popup_aebf174e12a64dcbac59f255803f8e6a.setContent(html_f3511f14b2e5c1208758b15d880a0233);
+            
+        
+
+        circle_marker_cce918aa82ac8e33bb393828ea3ae21e.bindPopup(popup_aebf174e12a64dcbac59f255803f8e6a)
+        ;
+
+        
+    
+    
+            circle_marker_cce918aa82ac8e33bb393828ea3ae21e.bindTooltip(
+                `<div>
+                     Santa Justa: 145 trayectos en Feria (Haz clic)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_14dd4c0e3b9449713c51f21a32d33d00 = L.circleMarker(
+                [37.4025, -5.9881],
+                {"bubblingMouseEvents": true, "color": "#1976D2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1976D2", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_95ba2bc901cebef7d571ec1a3dd25c96);
+        
+    
+        var popup_403c4883d23459dc5f5be2ba77b300ac = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_ee058276575910299298f814b10aa5fc = $(`<div id="html_ee058276575910299298f814b10aa5fc" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 225px;">         <h4 style="margin-bottom: 5px; color: #1976D2;">📍 Macarena</h4>         <b>Trayectos (Ida/Vuelta) en Feria:</b> 74<br>         <b>Precio medio Normal:</b> 8.75 €<br>         <b>Precio medio Feria:</b> 11.91 €<br>         <b>Subida media:</b> <span style="color: green;">+36.1%</span>     </div>     </div>`)[0];
+                popup_403c4883d23459dc5f5be2ba77b300ac.setContent(html_ee058276575910299298f814b10aa5fc);
+            
+        
+
+        circle_marker_14dd4c0e3b9449713c51f21a32d33d00.bindPopup(popup_403c4883d23459dc5f5be2ba77b300ac)
+        ;
+
+        
+    
+    
+            circle_marker_14dd4c0e3b9449713c51f21a32d33d00.bindTooltip(
+                `<div>
+                     Macarena: 74 trayectos en Feria (Haz clic)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_03f00a165c10a2575076072e63e680f2 = L.circleMarker(
+                [37.418, -5.8931],
+                {"bubblingMouseEvents": true, "color": "#1976D2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1976D2", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_95ba2bc901cebef7d571ec1a3dd25c96);
+        
+    
+        var popup_d2d28e9cfa4da51ff0a5c9796d5e13c9 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_7640da715c2036e7a749f7452a14df52 = $(`<div id="html_7640da715c2036e7a749f7452a14df52" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 225px;">         <h4 style="margin-bottom: 5px; color: #1976D2;">📍 Aeropuerto</h4>         <b>Trayectos (Ida/Vuelta) en Feria:</b> 61<br>         <b>Precio medio Normal:</b> 29.12 €<br>         <b>Precio medio Feria:</b> 48.99 €<br>         <b>Subida media:</b> <span style="color: green;">+68.2%</span>     </div>     </div>`)[0];
+                popup_d2d28e9cfa4da51ff0a5c9796d5e13c9.setContent(html_7640da715c2036e7a749f7452a14df52);
+            
+        
+
+        circle_marker_03f00a165c10a2575076072e63e680f2.bindPopup(popup_d2d28e9cfa4da51ff0a5c9796d5e13c9)
+        ;
+
+        
+    
+    
+            circle_marker_03f00a165c10a2575076072e63e680f2.bindTooltip(
+                `<div>
+                     Aeropuerto: 61 trayectos en Feria (Haz clic)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
